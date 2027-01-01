@@ -1,0 +1,10 @@
+name: ara6157
+version: 0.1.0
+authors:
+  - allyxzs
+description: "ARA 6157 · Chronicler · Festivals & Celebrations — Crystal core, local-first, trilingual (EN/PT/ES) leisure agent"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6157:
+    main: src/main.cr
